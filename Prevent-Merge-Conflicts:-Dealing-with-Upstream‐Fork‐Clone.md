@@ -38,7 +38,7 @@ git merge upstream/master
 
 ### 2. Verify that the changes are updated
 Compare edits from `https://github.com/AY2526S2-CS2103T-W13-3/tp` and your local clone.
-There is a chance you will face a **merge conflict** here, please refer to <additional wiki-page to be done> on how to deal with it.
+There is a chance you will face a **merge conflict** here, please refer to `<additional wiki-page to be done>` on how to deal with it.
 
 ### 3. Proceed with edits, and push to your fork
 _This section is omitted as it represents your personal workflow._
