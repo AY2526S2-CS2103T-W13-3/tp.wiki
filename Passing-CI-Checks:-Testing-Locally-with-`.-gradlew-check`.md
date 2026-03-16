@@ -1,10 +1,12 @@
-## Running CI Checks Locally
+## Running CI Checks Locally (with Coverage)
 
-Before committing or pushing to GitHub, run the following command to ensure your code passes tests and style checks:
+Before committing or pushing to GitHub, you can run the following to ensure your code passes **tests, style checks, and generates coverage reports**.
 
 ```bash
-./gradlew check
+./gradlew clean test integrationTest jacocoTestReport jacocoIntegrationTestReport checkstyleMain checkstyleTest
 ```
+
+## Running CI Checks Locally (with Coverage)
 
 ---
 ### Running Local Tests Individually
