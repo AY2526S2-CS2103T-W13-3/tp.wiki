@@ -3,7 +3,7 @@
 Before committing or pushing to GitHub, you can run the following to ensure your code passes **tests, style checks, and generates coverage reports**.
 
 ```bash
-./gradlew clean test integrationTest jacocoTestReport jacocoIntegrationTestReport checkstyleMain checkstyleTest
+./gradlew clean test jacocoTestReport checkstyleMain checkstyleTest 
 ```
 
 ## Running CI Checks Locally (with Coverage)
