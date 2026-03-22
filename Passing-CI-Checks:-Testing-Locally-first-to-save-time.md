@@ -4,6 +4,7 @@ Before committing or pushing to GitHub, run the following script **from the proj
 
 ```bash
 ./run-checks.sh
+```
 
 This script performs:
 
