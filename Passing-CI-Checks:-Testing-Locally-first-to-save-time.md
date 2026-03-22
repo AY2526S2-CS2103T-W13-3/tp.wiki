@@ -21,7 +21,7 @@ This is equivalent to doing:
 ./gradlew clean test jacocoTestReport checkstyleMain checkstyleTest check coverage
 ```
 
-As there is an abstraction run-checks.sh created in the project root folder.
+As there is an abstraction `run-checks.sh` created in the project root folder.
 
 ## Running CI Checks Locally (with Coverage)
 
