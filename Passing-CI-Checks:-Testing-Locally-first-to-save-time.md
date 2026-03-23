@@ -1,6 +1,6 @@
 ## Running CI Checks Locally (with Coverage)
 
-Before committing or pushing to GitHub, run the following script **from the project root folder** to ensure your code passes **tests, style checks, and generates coverage reports**: (Note that MD Files are not covered)
+Before committing or pushing to GitHub, run the following script **from the project root folder** to ensure your code passes **tests, style checks, and generates coverage reports**:
 
 ```bash
 ./run-all-checks.sh
