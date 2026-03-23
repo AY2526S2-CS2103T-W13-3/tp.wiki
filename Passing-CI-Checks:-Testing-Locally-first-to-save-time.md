@@ -3,7 +3,7 @@
 Before committing or pushing to GitHub, run the following script **from the project root folder** to ensure your code passes **tests, style checks, and generates coverage reports**: (Note that MD Files are not covered)
 
 ```bash
-./run-checks.sh
+./run-all-checks.sh
 ```
 
 This script performs:
@@ -19,11 +19,10 @@ This is equivalent to doing:
 
 ```bash
 ./gradlew clean test jacocoTestReport checkstyleMain checkstyleTest check coverage
+./.github/run-checks.sh
 ```
 
 As there is an abstraction `run-checks.sh` created in the project root folder.
-
-## Running CI Checks Locally (with Coverage)
 
 ---
 ### Running Local Tests Individually
